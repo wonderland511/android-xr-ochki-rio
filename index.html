@@ -138,14 +138,7 @@ td a{font-weight:600}
 .sticker{flex:0 0 auto;width:118px;height:118px;margin:-6px 6px 10px 0;transform:rotate(6deg)}
 .sticker img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:5px solid #fff;
   box-shadow:0 8px 22px rgba(0,0,0,.28);display:block}
-.checks{display:grid;gap:10px}
-.chk{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:15px 18px}
-.chk .claim{font-weight:650}
-.chk .ans{color:var(--soft);font-size:15.5px;margin-top:3px}
 
-.sources{columns:2;column-gap:28px;padding-left:20px;font-size:15px;color:var(--muted)}
-.sources li{break-inside:avoid;margin-bottom:7px}
-@media (max-width:760px){.sources{columns:1}}
 footer{padding:30px 0 60px;color:var(--muted);font-size:14px}
 
 /* лайтбокс */
@@ -352,51 +345,16 @@ footer{padding:30px 0 60px;color:var(--muted);font-size:14px}
 </section>
 
 <section id="how">
-  <h2 class="rise">Как всё-таки получить в Рио</h2>
+  <div class="check-head">
+    <h2 class="rise">Как всё-таки получить в Рио</h2>
+    <div class="sticker rise d2"><img src="img/kotik-v-ochkah.jpg" alt="Смешной котик в съехавших солнечных очках" width="320" height="320"></div>
+  </div>
   <div class="steps">
     <div class="step rise d1">
       <h3>Для очков Google важнее аккаунт, а не доставка</h3>
       <p>Очки Warby Parker и Gentle Monster работают только с Google-аккаунтом из США или Южной Кореи. С бразильским аккаунтом они не заработают, даже если их привезти.</p>
     </div>
   </div>
-</section>
-
-<section id="check">
-  <div class="check-head">
-    <h2 class="rise">Сверка с вашим списком</h2>
-    <div class="sticker rise d2"><img src="img/kotik-v-ochkah.jpg" alt="Смешной котик в съехавших солнечных очках" width="320" height="320"></div>
-  </div>
-  <div class="checks">
-    <div class="chk rise"><span class="pill ok">Верно</span><div><div class="claim">Samsung Galaxy XR — в продаже</div><div class="ans">С октября 2025 в США и Корее, с 10.07.2026 в Великобритании. В Бразилии продаж нет.</div></div></div>
-    <div class="chk rise"><span class="pill ok">Верно</span><div><div class="claim">XREAL AURA — вышли</div><div class="ans">Запуск 28.10.2026, отправки с середины ноября.</div></div></div>
-    <div class="chk rise"><span class="pill ok">Верно</span><div><div class="claim">Google AI Glasses в продаже с 10 декабря 2026</div><div class="ans">Да, в блоге Google от 10.12.2026. Официальное название — Intelligent Eyewear.</div></div></div>
-    <div class="chk rise"><span class="pill warn">Уточнение</span><div><div class="claim">Модели Gentle Monster и Warby Parker продаются в США и Южной Корее</div><div class="ans">Про Южную Корею Google пишет только для Gentle Monster. Warby Parker продаёт на своём сайте и в своих магазинах в США.</div></div></div>
-    <div class="chk rise"><span class="pill ok">Верно</span><div><div class="claim">Gemini, перевод речи, фото, голосовая навигация; дисплея нет</div><div class="ans">Да. Перевод — на 70+ языков, камера 12 Мп, маршрут проговаривается в ухо.</div></div></div>
-    <div class="chk rise"><span class="pill ok">Верно</span><div><div class="claim">Очки с дисплеем в линзах — дата не объявлена</div><div class="ans">Да. Google говорит только «2027», октябрь 2027 — неофициальные данные The Bell.</div></div></div>
-  </div>
-</section>
-
-<section id="sources">
-  <h2 class="rise">Откуда данные</h2>
-  <ol class="sources">
-    <li><a href="https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/" target="_blank" rel="noopener">Блог Google, 12.11.2026</a> — предзаказ, цены от $395 и $449, страны, ограничение по аккаунту, совместимые телефоны</li>
-    <li><a href="https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/" target="_blank" rel="noopener">Блог Google, 10.12.2026</a> — старт продаж, «Available in the U.S. and Korea»</li>
-    <li><a href="https://glasses.google/" target="_blank" rel="noopener">glasses.google</a> — официальная страница очков</li>
-    <li><a href="https://www.warbyparker.com/intelligent-eyewear" target="_blank" rel="noopener">Warby Parker — Intelligent Eyewear</a> — цена от $395, характеристики</li>
-    <li><a href="https://www.warbyparker.com/help/other/GE7KN0tfSgisCx1J4fjxYg" target="_blank" rel="noopener">Warby Parker — «Where do you ship?»</a> — страны доставки</li>
-    <li><a href="https://www.gentlemonster.com/us/en/category/intelligent-eyewear/shop-all" target="_blank" rel="noopener">Gentle Monster США</a> — цены $449, $469, $489</li>
-    <li><a href="https://www.gentlemonster.com/int/en/category/intelligent-eyewear/shop-all" target="_blank" rel="noopener">Gentle Monster, международный сайт</a> — «not available for purchase in your country»</li>
-    <li><a href="https://9to5google.com/2026/11/12/google-intelligent-eyewear-glasses/" target="_blank" rel="noopener">9to5Google, 12.11.2026</a> — вес, камера, батарея, число вариантов</li>
-    <li><a href="https://us.shop.xreal.com/products/xreal-aura" target="_blank" rel="noopener">Магазин XREAL США</a> и <a href="https://www.xreal.com/us/aura" target="_blank" rel="noopener">xreal.com/us/aura</a> — цены и характеристики</li>
-    <li><a href="https://us.shop.xreal.com/policies/shipping-policy" target="_blank" rel="noopener">XREAL — Shipping policy</a> — доставка только по США</li>
-    <li><a href="https://roadtovr.com/google-ar-glasses-xreal-aura-release-date-price/" target="_blank" rel="noopener">Road to VR, 28.10.2026</a> — запуск AURA, страны</li>
-    <li><a href="https://www.samsung.com/us/xr/galaxy-xr/galaxy-xr/" target="_blank" rel="noopener">Samsung США — Galaxy XR</a> — цена от $1&nbsp;799,99</li>
-    <li><a href="https://order-help.us.samsung.com/articles/shipping-delivery/where-does-samsung-ship-to/669e317679828c791e799f26" target="_blank" rel="noopener">Samsung США — «Where does Samsung ship to?»</a> — 50 штатов, без посредников</li>
-    <li><a href="https://news.samsung.com/br/samsung-galaxy-xr-evolui-o-trabalho-na-era-da-ai-com-novos-recursos-empresariais-e-funcionalidades-para-o-dia-a-dia" target="_blank" rel="noopener">Samsung Newsroom Brasil, 07.04.2026</a> — в Бразилии не планируется</li>
-    <li><a href="https://news.samsung.com/uk/galaxy-xr-is-available-to-buy-now-in-the-uk" target="_blank" rel="noopener">Samsung Newsroom UK, 10.07.2026</a> — старт в Великобритании</li>
-    <li><a href="https://9to5google.com/2026/05/19/google-samsung-android-xr-glasses-styles-release-date/" target="_blank" rel="noopener">9to5Google, 19.05.2026</a> — Google на I/O: очки с дисплеем в 2027</li>
-    <li><a href="https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/" target="_blank" rel="noopener">9to5Google, 20.12.2026</a> — The Bell: Samsung целится в октябрь 2027</li>
-  </ol>
 </section>
 
 <footer>
